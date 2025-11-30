@@ -1,0 +1,25 @@
+{
+  "data": {
+    "data_path": "data/eng_hindi.csv",
+    "max_length": 50,
+    "train_ratio": 0.8,
+    "val_ratio": 0.1
+  },
+  "model": {
+    "model_type": "lstm",
+    "embedding_dim": 256,
+    "hidden_dim": 512,
+    "n_layers": 2,
+    "dropout": 0.3,
+    "attention": true
+  },
+  "training": {
+    "batch_size": 32,
+    "n_epochs": 20,
+    "learning_rate": 0.001,
+    "clip": 1.0
+  },
+  "output": {
+    "output_dir": "output"
+  }
+}
